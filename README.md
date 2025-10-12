@@ -13,4 +13,4 @@ Step 3: Cuisine Options
 Step 4: Experiences
 Step 5: Full Travel Plan/Itinerary
 
-Built by Yuga Patel, Ditya Nagri, Anant Asthana @ MIT
+Built by Yuga Patel, Deetya Nagri, Anant Asthana @ MIT
